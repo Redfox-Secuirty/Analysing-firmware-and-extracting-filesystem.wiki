@@ -36,7 +36,7 @@ o **Analyze Executables:** Use reverse engineering tools (e.g., Ghidra, IDA Pro,
 
 o **Check for Vulnerabilities:** Look for known vulnerabilities in software components and outdated libraries.
 
-> * **Dynamic Analysis: **
+> * **Dynamic Analysis:**
 
 o **Emulate the Firmware:** Use emulation tools (e.g., QEMU) to run the firmware in a controlled environment.
 
