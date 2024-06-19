@@ -137,23 +137,31 @@ Journalling Flash File System version 2 or JFFS2 is a log-structured file system
 Mounting the JFFS2 filesystem.
 
 > * Create the block device.
+
 `$ mknod /dev/mtdblock0 b 31 0`
 
 > * Create a directory for the JFFS2 filesystem in /mnt directory.
+
 `$ mkdir /mnt/jffs2_file`
 
 > * Load the required kernel modules, these modules provide the necessary functionality to interact with JFFS2 filesystems and the memory technology devices.
+
 `$ modprobe jffs2`
+
 `$ modprobe mtdram`
+
 `$ modprobe mtdblock`
 
 > * Write the image to /dev/mtdblock0 using dd too.
+
 `$ dd if=600000.jffs2 of=/dev/mtdblock0`
 
 > * Mount the filesystem to /mnt/jffs2_file
+
 `$ mount -f jffs2 /dev/mtdblock0 /mnt/jffs2_file`
 
 > * Jump into the mounted filesystem.
+
 `$ cd /mnt/jfffs2_file`
 
 This command sequence facilitates the extraction and mounting of a JFFS2 filesystem from a router firmware image.
